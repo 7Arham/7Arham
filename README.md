@@ -63,13 +63,15 @@ Strengthening my algorithmic thinking and problem-solving skills, one problem at
 
 </div>
 
-<!-- After the Generate contribution snake workflow succeeds, uncomment the block below.
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/7Arham/7Arham/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/7Arham/7Arham/output/snake.svg" />
   <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/7Arham/7Arham/output/snake.svg" />
 </picture>
--->
+
 
 ---
 
